@@ -1,6 +1,20 @@
 # School Management System
 
-A full-stack School Management System designed to streamline academic and administrative operations through role-based dashboards, student records, attendance, examinations, results, and fee management.
+<p align="center">
+  <strong>A modern full-stack platform for school administration and academic management.</strong>
+</p>
+
+<p align="center">
+  <a href="https://schoolmanangementbykabeer.netlify.app/"><strong>🌐 Open Live Demo</strong></a>
+  &nbsp; • &nbsp;
+  <a href="https://github.com/kabeerul-ali/Schoole-manage-ment"><strong>💻 View Source Code</strong></a>
+</p>
+
+<p align="center">
+  <a href="https://schoolmanangementbykabeer.netlify.app/">Live Website</a> |
+  <a href="https://github.com/kabeerul-ali">Developer Profile</a> |
+  <a href="media/">Screenshots & Videos</a>
+</p>
 
 **Built by [Kabeerul Ali](https://github.com/kabeerul-ali)**
 
@@ -115,10 +129,13 @@ npm run dev
 
 Use the backend package scripts and documented environment variable names from the source repository for backend development. Do not assume frontend and backend environment variables are interchangeable.
 
-## Demo
+## Live Demo
 
-- **Live application:** [School Management System](https://schoolmanangementbykabeer.netlify.app/)
-- **Source repository:** [Schoole-manage-ment](https://github.com/kabeerul-ali/Schoole-manage-ment)
+<https://schoolmanangementbykabeer.netlify.app/>
+
+Open the [live School Management System](https://schoolmanangementbykabeer.netlify.app/) to explore the deployed application.
+
+**Source repository:** [kabeerul-ali/Schoole-manage-ment](https://github.com/kabeerul-ali/Schoole-manage-ment)
 
 The live demo may be unavailable during deployment or maintenance. Do not enter real personal information into a public demo.
 
