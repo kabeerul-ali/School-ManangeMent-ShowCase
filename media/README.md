@@ -1,29 +1,73 @@
-# Project Media
+# Showcase Media Guide
 
-Use this directory for sanitized screenshots and short demonstration videos.
+This folder stores sanitized screenshots and short walkthrough videos for the School Management System showcase.
 
-## Folders
-- screenshots/ — PNG or JPG screenshots.
-- videos/ — MP4 walkthroughs or short feature demos.
+## Folder structure
 
-## Suggested screenshot filenames
-- admin-dashboard.png
-- student-management.png
-- faculty-management.png
-- teacher-dashboard.png
-- attendance-management.png
-- examiner-exams.png
-- examiner-results.png
-- accountant-fees.png
-- headmaster-dashboard.png
-- public-homepage.png
-- student-performance-portal.png
+- `screenshots/` — dashboard and feature screenshots (PNG or JPG).
+- `videos/` — short MP4 feature walkthroughs.
 
-## Before uploading
-1. Blur or replace student names, admission numbers, dates of birth, phone numbers, addresses, parent details, and marks that identify real students.
-2. Never include passwords, API keys, JWTs, MongoDB URIs, email credentials, or browser storage/token screenshots.
-3. Prefer demo accounts and synthetic records.
-4. Keep videos short and focused on one workflow.
-5. Compress large media files; use Git LFS or an external video host if files exceed GitHub's normal file-size limits.
+## Screenshot filename checklist
 
-Do not upload production database exports or real student records.
+Save each image inside `media/screenshots/` using the exact filename below. The main [README](../README.md) already references these names, so the screenshots will appear there when uploaded.
+
+### Administrator
+- `administrator-dashboard.png`
+- `administrator-students.png`
+- `administrator-faculty.png`
+- `administrator-school-management.png`
+- `administrator-attendance.png`
+- `administrator-results.png`
+
+### Headmaster
+- `headmaster-dashboard.png`
+- `headmaster-students.png`
+- `headmaster-attendance.png`
+- `headmaster-results.png`
+- `headmaster-classes.png`
+- `headmaster-facilities.png`
+- `headmaster-gallery.png`
+- `headmaster-events.png`
+
+### Teacher
+- `teacher-dashboard.png`
+- `teacher-today-attendance.png`
+- `teacher-attendance-view.png`
+- `teacher-result-view.png`
+
+### Examiner
+- `examiner-dashboard.png`
+- `examiner-exams.png`
+- `examiner-results.png`
+
+### Accountant
+- `accountant-dashboard.png`
+- `accountant-fee-management.png`
+
+### Admission Staff
+- `admission-staff-dashboard.png`
+- `admission-students.png`
+- `admission-queries.png`
+
+### Public Website & Parent Portal
+- `public-homepage.png`
+- `public-upcoming-exams.png`
+- `parent-student-performance-verification.png`
+- `parent-student-results.png`
+- `parent-student-monthly-attendance.png`
+
+### Optional
+- `login-page.png`
+- `mobile-public-homepage.png`
+- `mobile-parent-performance.png`
+
+## Before uploading — important privacy checklist
+
+1. Use demo accounts and synthetic student records wherever possible.
+2. Blur or redact real student names, admission numbers, roll numbers, dates of birth, phone numbers, addresses, parent details, photographs, and identifiable marks/results.
+3. Never show passwords, API keys, JWT/access tokens, MongoDB URLs, email credentials, environment files, or browser storage.
+4. Avoid screenshots containing personal browser tabs, private notifications, or account details.
+5. Keep walkthrough videos short and focused on one feature.
+6. Compress large media files. For large videos, use an approved external video host or Git LFS.
+
+**Do not upload production database exports, private records, or unredacted student information.**
