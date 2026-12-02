@@ -8,6 +8,8 @@
   <a href="https://schoolmanangementbykabeer.netlify.app/"><strong>🌐 Open Live Website</strong></a>
   &nbsp; · &nbsp;
   <a href="https://github.com/kabeerul-ali/Schoole-manage-ment"><strong>💻 View Application Source</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/kabeerul-ali/Schoole-manage-ment/releases/download/v1.1.0/app-release.apk"><strong>📱 Download Android App v1.1.0 (APK)</strong></a>
 </p>
 
 <p align="center">
@@ -31,6 +33,22 @@ It provides separate, permission-controlled workspaces for school roles and a pu
 
 **Live website:** [schoolmanangementbykabeer.netlify.app](https://schoolmanangementbykabeer.netlify.app/)  
 **Application source code:** [kabeerul-ali/Schoole-manage-ment](https://github.com/kabeerul-ali/Schoole-manage-ment)
+
+## Android App (Version 1.1.0)
+
+The project also includes a native Android application for staff and public users.
+
+<p align="center">
+  <a href="https://github.com/kabeerul-ali/Schoole-manage-ment/releases/download/v1.1.0/app-release.apk"><strong>⬇️ Download Green Valley Public School Android App (APK)</strong></a>
+</p>
+
+- **Current release:** v1.1.0
+- **Package:** Android APK (11.9 MB)
+- **Includes:** Public school portal, staff sign-in, role-based dashboards, and the available school workflows for attendance, students, fees, examinations, and results.
+- **Install:** Download the APK on an Android phone, open the downloaded file, allow installation from that source if Android asks, and follow the installer.
+- **Updates:** Check the [GitHub Releases page](https://github.com/kabeerul-ali/Schoole-manage-ment/releases) for future versions.
+
+> Android may display a security prompt when installing an APK downloaded outside Google Play. Install only if you trust the source and have verified the release.
 
 ## Highlights
 
@@ -228,6 +246,8 @@ For backend development, follow the environment variable examples and scripts in
 ## Project Links
 
 - **Live website:** https://schoolmanangementbykabeer.netlify.app/
+- **Android APK (v1.1.0):** https://github.com/kabeerul-ali/Schoole-manage-ment/releases/download/v1.1.0/app-release.apk
+- **All releases:** https://github.com/kabeerul-ali/Schoole-manage-ment/releases
 - **Application source:** https://github.com/kabeerul-ali/Schoole-manage-ment
 - **Showcase repository:** https://github.com/kabeerul-ali/School-ManangeMent-ShowCase
 - **Developer:** [Kabeerul Ali](https://github.com/kabeerul-ali)
@@ -246,6 +266,22 @@ Isme har staff role ke liye alag dashboard aur permissions hain. Saath hi ek pub
 
 **Live Website:** [schoolmanangementbykabeer.netlify.app](https://schoolmanangementbykabeer.netlify.app/)  
 **Application Source Code:** [Schoole-manage-ment](https://github.com/kabeerul-ali/Schoole-manage-ment)
+
+## Android App Download (Version 1.1.0)
+
+School Management System ka Android app bhi available hai. Aap ise neeche diye gaye official GitHub link se download kar sakte hain.
+
+<p align="center">
+  <a href="https://github.com/kabeerul-ali/Schoole-manage-ment/releases/download/v1.1.0/app-release.apk"><strong>📱 Android App Download Karein (APK)</strong></a>
+</p>
+
+- **Version:** v1.1.0
+- **File:** `app-release.apk` (11.9 MB)
+- **Features:** Public School Portal, Staff Login, role-wise dashboards aur available attendance, students, fees, exams aur results workflows.
+- **Install kaise karein:** Android phone par APK download karein, file open karein, agar prompt aaye to us source se installation allow karein, phir Install par tap karein.
+- **Future updates:** [GitHub Releases](https://github.com/kabeerul-ali/Schoole-manage-ment/releases) page check karein.
+
+> APK ko sirf official release link se download karein. Android installation ke waqt security prompt dikha sakta hai.
 
 ## Project ki khaas baatein
 
@@ -447,6 +483,8 @@ Backend ke liye `backend/package.json`, `backend/README.md` aur environment exam
 ## Important Links
 
 - **Live Website:** https://schoolmanangementbykabeer.netlify.app/
+- **Android App Download (v1.1.0):** https://github.com/kabeerul-ali/Schoole-manage-ment/releases/download/v1.1.0/app-release.apk
+- **All Releases:** https://github.com/kabeerul-ali/Schoole-manage-ment/releases
 - **Application Source:** https://github.com/kabeerul-ali/Schoole-manage-ment
 - **Showcase Repository:** https://github.com/kabeerul-ali/School-ManangeMent-ShowCase
 - **Developer:** [Kabeerul Ali](https://github.com/kabeerul-ali)
